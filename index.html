@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Welcome to my simple calculator page!</h2>
+    <p id="numbers"></p>
+    <p id="summ"></p>
+    <p id="diffe"></p>
+    <p id="modu"></p>
+    <script>
+        // Step 1: Get two numbers using prompt
+        let num1 = Number(prompt("Enter the first number:"));
+        let num2 = Number(prompt("Enter the second number:"));
+        // Step 2: Perform operations
+        let sum = num1 + num2;
+        let diff = num1 - num2;
+        let mod = num1 % num2;
+        // Step 3.1: Display numbers and results using document.write()
+        // Display the numbers
+        document.write("Numbers: " + num1 + " and " + num2);
+        document.write("<br>");
+        // Step 3.2: Display the answers
+        document.write("Sum: " + sum);
+        document.write("Difference: " + diff);
+        document.write("Modulus: " + mod);
+        // Step 4.1: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Step 4.2: Display the answers
+        document.getElementById("summ").innerHTML =
+        "Sum: " + sum + "<br>";
+        document.getElementById("diffe").innerHTML =
+        "Difference: " + diff + "<br>";
+        document.getElementById("modu").innerHTML =
+        "Modulus: " + mod + "<br>";
+
+    </script>
+</body>
+</html>
